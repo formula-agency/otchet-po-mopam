@@ -24893,6 +24893,16 @@
     {
       "_id": {
         "day": "2026-11-28",
+        "mopName": "Ковалев Иван"
+      },
+      "airSeconds": 31,
+      "calls": 21,
+      "successfulTargetCalls": 0,
+      "targetCalls": 1
+    },
+    {
+      "_id": {
+        "day": "2026-11-28",
         "mopName": "Полстянова Татьяна"
       },
       "airSeconds": 1642,
@@ -24922,5 +24932,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T16:56:09+00:00"
+  "updatedAt": "2026-11-28T23:43:53+00:00"
 }
