@@ -84904,7 +84904,10 @@
       "previousDate": "2026-11-26"
     },
     "2026-11-28": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "5361",
+        "7125"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-11-28",
@@ -85453,44 +85456,6 @@
           "stageId": "",
           "stageName": "Дожать на встречу",
           "title": "Владимир",
-          "utmSource": "leadit"
-        },
-        {
-          "dateCreate": "2026-05-29",
-          "daysWithoutAttempt": 1,
-          "daysWithoutCall": 26,
-          "dealId": "5361",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/5361/",
-          "lastCallAttemptDate": "2026-11-27",
-          "lastSuccessfulCommunicationDate": "2026-11-02",
-          "meetingHeld": false,
-          "mopId": "",
-          "mopName": "Султанов Есен",
-          "offerCallsByDate": {
-            "2026-10-13": 1
-          },
-          "offerCallsCount": 1,
-          "stageId": "",
-          "stageName": "Дожать на встречу",
-          "title": "Алена",
-          "utmSource": "leadit"
-        },
-        {
-          "dateCreate": "2026-10-29",
-          "daysWithoutAttempt": 23,
-          "daysWithoutCall": 25,
-          "dealId": "7125",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7125/",
-          "lastCallAttemptDate": "2026-11-05",
-          "lastSuccessfulCommunicationDate": "2026-11-03",
-          "meetingHeld": false,
-          "mopId": "",
-          "mopName": "Абоскалова Анна",
-          "offerCallsByDate": {},
-          "offerCallsCount": 0,
-          "stageId": "",
-          "stageName": "Дожать на встречу",
-          "title": "Андрей",
           "utmSource": "leadit"
         },
         {
@@ -86163,7 +86128,6 @@
         "4692",
         "4736",
         "4797",
-        "5361",
         "5405",
         "5538",
         "5759",
@@ -86194,7 +86158,6 @@
         "7077",
         "7089",
         "7107",
-        "7125",
         "7148",
         "7159",
         "7189",

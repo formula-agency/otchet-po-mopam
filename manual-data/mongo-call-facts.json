@@ -24745,10 +24745,10 @@
         "day": "2026-11-27",
         "mopName": "Жуков Лев"
       },
-      "airSeconds": 0,
+      "airSeconds": 127,
       "calls": 7,
       "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "targetCalls": 1
     },
     {
       "_id": {
@@ -24845,20 +24845,20 @@
         "day": "2026-11-28",
         "mopName": "Абоскалова Анна"
       },
-      "airSeconds": 0,
-      "calls": 0,
+      "airSeconds": 684,
+      "calls": 3,
       "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "targetCalls": 1
     },
     {
       "_id": {
         "day": "2026-11-28",
         "mopName": "Аверкиев Дмитрий"
       },
-      "airSeconds": 237,
-      "calls": 5,
+      "airSeconds": 272,
+      "calls": 11,
       "successfulTargetCalls": 0,
-      "targetCalls": 1
+      "targetCalls": 2
     },
     {
       "_id": {
@@ -24866,7 +24866,7 @@
         "mopName": "Данчук Марина"
       },
       "airSeconds": 0,
-      "calls": 1,
+      "calls": 2,
       "successfulTargetCalls": 0,
       "targetCalls": 0
     },
@@ -24875,8 +24875,18 @@
         "day": "2026-11-28",
         "mopName": "Жуков Лев"
       },
+      "airSeconds": 95,
+      "calls": 4,
+      "successfulTargetCalls": 0,
+      "targetCalls": 1
+    },
+    {
+      "_id": {
+        "day": "2026-11-28",
+        "mopName": "Зенкова Анастасия"
+      },
       "airSeconds": 0,
-      "calls": 1,
+      "calls": 0,
       "successfulTargetCalls": 0,
       "targetCalls": 0
     },
@@ -24885,15 +24895,25 @@
         "day": "2026-11-28",
         "mopName": "Полстянова Татьяна"
       },
+      "airSeconds": 1642,
+      "calls": 2,
+      "successfulTargetCalls": 0,
+      "targetCalls": 1
+    },
+    {
+      "_id": {
+        "day": "2026-11-28",
+        "mopName": "Султанов Есен"
+      },
       "airSeconds": 0,
-      "calls": 1,
+      "calls": 5,
       "successfulTargetCalls": 0,
       "targetCalls": 0
     },
     {
       "_id": {
         "day": "2026-11-28",
-        "mopName": "Султанов Есен"
+        "mopName": "Яловая Надежда"
       },
       "airSeconds": 0,
       "calls": 2,
@@ -24902,5 +24922,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T07:50:19+00:00"
+  "updatedAt": "2026-11-28T16:56:09+00:00"
 }
