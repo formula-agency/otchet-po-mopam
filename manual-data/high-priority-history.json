@@ -86179,7 +86179,9 @@
       "previousDate": "2026-11-27"
     },
     "2026-11-29": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "7107"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-11-29",
@@ -86656,11 +86658,11 @@
         },
         {
           "dateCreate": "2026-10-28",
-          "daysWithoutAttempt": 9,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 31,
           "dealId": "7107",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7107/",
-          "lastCallAttemptDate": "2026-11-20",
+          "lastCallAttemptDate": "2026-11-29",
           "lastSuccessfulCommunicationDate": "2026-10-29",
           "meetingHeld": true,
           "mopId": "",
@@ -87082,24 +87084,6 @@
           "utmSource": "leadit"
         },
         {
-          "dateCreate": "2026-04-10",
-          "daysWithoutAttempt": 19,
-          "daysWithoutCall": 19,
-          "dealId": "4686",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/4686/",
-          "lastCallAttemptDate": "2026-11-10",
-          "lastSuccessfulCommunicationDate": "2026-11-10",
-          "meetingHeld": false,
-          "mopId": "",
-          "mopName": "Фабрициус Татьяна",
-          "offerCallsByDate": {},
-          "offerCallsCount": 0,
-          "stageId": "",
-          "stageName": "Дожать на встречу",
-          "title": "Геннадий гнитий",
-          "utmSource": "leadit"
-        },
-        {
           "dateCreate": "2026-10-26",
           "daysWithoutAttempt": 18,
           "daysWithoutCall": 18,
@@ -87414,7 +87398,6 @@
         "4278",
         "4600",
         "4616",
-        "4686",
         "4692",
         "4736",
         "4797",
