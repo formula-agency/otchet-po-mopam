@@ -24085,10 +24085,10 @@
         "day": "2026-11-23",
         "mopName": "Аверкиев Дмитрий"
       },
-      "airSeconds": 0,
+      "airSeconds": 32,
       "calls": 10,
       "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "targetCalls": 1
     },
     {
       "_id": {
@@ -24175,10 +24175,10 @@
         "day": "2026-11-23",
         "mopName": "Султанов Есен"
       },
-      "airSeconds": 1974,
+      "airSeconds": 2709,
       "calls": 17,
       "successfulTargetCalls": 1,
-      "targetCalls": 6
+      "targetCalls": 7
     },
     {
       "_id": {
@@ -24235,10 +24235,10 @@
         "day": "2026-11-24",
         "mopName": "Аверкиев Дмитрий"
       },
-      "airSeconds": 0,
+      "airSeconds": 1480,
       "calls": 8,
-      "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "successfulTargetCalls": 1,
+      "targetCalls": 3
     },
     {
       "_id": {
@@ -24265,30 +24265,30 @@
         "day": "2026-11-24",
         "mopName": "Градцева Елена"
       },
-      "airSeconds": 0,
-      "calls": 11,
+      "airSeconds": 564,
+      "calls": 10,
       "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "targetCalls": 1
     },
     {
       "_id": {
         "day": "2026-11-24",
         "mopName": "Григорович Елена"
       },
-      "airSeconds": 0,
-      "calls": 13,
-      "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "airSeconds": 1047,
+      "calls": 12,
+      "successfulTargetCalls": 1,
+      "targetCalls": 2
     },
     {
       "_id": {
         "day": "2026-11-24",
         "mopName": "Данчук Марина"
       },
-      "airSeconds": 925,
+      "airSeconds": 1103,
       "calls": 17,
       "successfulTargetCalls": 3,
-      "targetCalls": 3
+      "targetCalls": 4
     },
     {
       "_id": {
@@ -24345,10 +24345,10 @@
         "day": "2026-11-24",
         "mopName": "Султанов Есен"
       },
-      "airSeconds": 345,
+      "airSeconds": 650,
       "calls": 12,
       "successfulTargetCalls": 1,
-      "targetCalls": 1
+      "targetCalls": 3
     },
     {
       "_id": {
@@ -24375,20 +24375,20 @@
         "day": "2026-11-24",
         "mopName": "Ядрышникова Кристина"
       },
-      "airSeconds": 174,
+      "airSeconds": 384,
       "calls": 10,
       "successfulTargetCalls": 1,
-      "targetCalls": 1
+      "targetCalls": 2
     },
     {
       "_id": {
         "day": "2026-11-24",
         "mopName": "Яловая Надежда"
       },
-      "airSeconds": 390,
+      "airSeconds": 521,
       "calls": 8,
       "successfulTargetCalls": 0,
-      "targetCalls": 1
+      "targetCalls": 2
     },
     {
       "_id": {
@@ -24456,7 +24456,7 @@
         "mopName": "Жуков Лев"
       },
       "airSeconds": 232,
-      "calls": 9,
+      "calls": 10,
       "successfulTargetCalls": 1,
       "targetCalls": 1
     },
@@ -24526,7 +24526,7 @@
         "mopName": "Яловая Надежда"
       },
       "airSeconds": 0,
-      "calls": 11,
+      "calls": 10,
       "successfulTargetCalls": 0,
       "targetCalls": 0
     },
@@ -24973,6 +24973,16 @@
     {
       "_id": {
         "day": "2026-11-29",
+        "mopName": "Ковалев Иван"
+      },
+      "airSeconds": 0,
+      "calls": 0,
+      "successfulTargetCalls": 0,
+      "targetCalls": 0
+    },
+    {
+      "_id": {
+        "day": "2026-11-29",
         "mopName": "Погребинский Артем"
       },
       "airSeconds": 0,
@@ -25002,5 +25012,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T16:59:23+00:00"
+  "updatedAt": "2026-11-30T00:16:39+00:00"
 }
