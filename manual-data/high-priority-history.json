@@ -87453,7 +87453,9 @@
       "previousDate": "2026-11-28"
     },
     "2026-11-30": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "7062"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-11-30",
@@ -88005,6 +88007,26 @@
           "utmSource": "leadit"
         },
         {
+          "dateCreate": "2026-07-31",
+          "daysWithoutAttempt": 5,
+          "daysWithoutCall": 28,
+          "dealId": "5819",
+          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/5819/",
+          "lastCallAttemptDate": "2026-11-25",
+          "lastSuccessfulCommunicationDate": "2026-11-02",
+          "meetingHeld": false,
+          "mopId": "",
+          "mopName": "Жуков Лев",
+          "offerCallsByDate": {
+            "2026-11-02": 1
+          },
+          "offerCallsCount": 1,
+          "stageId": "",
+          "stageName": "Дожать на встречу",
+          "title": "Иван",
+          "utmSource": "leadit"
+        },
+        {
           "dateCreate": "2026-08-13",
           "daysWithoutAttempt": 5,
           "daysWithoutCall": 27,
@@ -88356,26 +88378,6 @@
           "utmSource": "leadit"
         },
         {
-          "dateCreate": "2026-10-26",
-          "daysWithoutAttempt": 19,
-          "daysWithoutCall": 19,
-          "dealId": "7062",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7062/",
-          "lastCallAttemptDate": "2026-11-11",
-          "lastSuccessfulCommunicationDate": "2026-11-11",
-          "meetingHeld": true,
-          "mopId": "",
-          "mopName": "Гавриленко Елена",
-          "offerCallsByDate": {
-            "2026-11-11": 1
-          },
-          "offerCallsCount": 1,
-          "stageId": "",
-          "stageName": "0-2 звонка после показа",
-          "title": "Виктория",
-          "utmSource": "leadit"
-        },
-        {
           "dateCreate": "2026-02-27",
           "daysWithoutAttempt": 19,
           "daysWithoutCall": 19,
@@ -88542,6 +88544,44 @@
           "stageId": "",
           "stageName": "0-2 звонка после показа",
           "title": "Сергей",
+          "utmSource": "leadit"
+        },
+        {
+          "dateCreate": "2026-10-29",
+          "daysWithoutAttempt": 0,
+          "daysWithoutCall": 16,
+          "dealId": "7120",
+          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7120/",
+          "lastCallAttemptDate": "2026-11-30",
+          "lastSuccessfulCommunicationDate": "2026-11-14",
+          "meetingHeld": false,
+          "mopId": "",
+          "mopName": "Султанов Есен",
+          "offerCallsByDate": {},
+          "offerCallsCount": 0,
+          "stageId": "",
+          "stageName": "Дожать на встречу",
+          "title": "Сергей Александрович",
+          "utmSource": "leadit"
+        },
+        {
+          "dateCreate": "2026-08-12",
+          "daysWithoutAttempt": 7,
+          "daysWithoutCall": 15,
+          "dealId": "5912",
+          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/5912/",
+          "lastCallAttemptDate": "2026-11-23",
+          "lastSuccessfulCommunicationDate": "2026-11-15",
+          "meetingHeld": true,
+          "mopId": "",
+          "mopName": "Султанов Есен",
+          "offerCallsByDate": {
+            "2026-11-12": 1
+          },
+          "offerCallsCount": 1,
+          "stageId": "",
+          "stageName": "0-2 звонка после показа",
+          "title": "Алексей",
           "utmSource": "leadit"
         },
         {
@@ -88717,7 +88757,6 @@
         "6966",
         "7000",
         "7046",
-        "7062",
         "7077",
         "7089",
         "7107",
@@ -88739,7 +88778,10 @@
         "7444"
       ],
       "newOverdueDealIds": [
-        "4552"
+        "4552",
+        "5819",
+        "5912",
+        "7120"
       ],
       "previousDate": "2026-11-29"
     }
