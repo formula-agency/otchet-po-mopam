@@ -21036,7 +21036,7 @@
         "mopName": "Яловая Надежда"
       },
       "airSeconds": 0,
-      "calls": 8,
+      "calls": 7,
       "successfulTargetCalls": 0,
       "targetCalls": 0
     },
@@ -25139,8 +25139,18 @@
       "calls": 4,
       "successfulTargetCalls": 2,
       "targetCalls": 2
+    },
+    {
+      "_id": {
+        "day": "2026-12-01",
+        "mopName": "Зенкова Анастасия"
+      },
+      "airSeconds": 413,
+      "calls": 1,
+      "successfulTargetCalls": 0,
+      "targetCalls": 1
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T23:27:25+00:00"
+  "updatedAt": "2026-12-01T04:41:27+00:00"
 }
