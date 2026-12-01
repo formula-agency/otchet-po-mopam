@@ -265,7 +265,7 @@ function isScoreboardMopIncluded(mopName) {
   const mopKey = normalizeNameKey(mopName);
   if (SCOREBOARD_EXCLUDED_MOP_NAMES.some((name) => normalizeNameKey(name) === mopKey)) return false;
   const range = scoreboardDateRange();
-  const currentMonth = String(data.generatedAt || '').slice(0, 7);
+  const currentMonth = monthKey(referenceDate());
   if (currentMonth && range.from?.slice(0, 7) <= currentMonth && range.to?.slice(0, 7) >= currentMonth) {
     const employee = (data.mopRoster || []).find((item) => normalizeNameKey(item.mopName) === mopKey);
     if (employee?.active === false) return false;
@@ -425,7 +425,7 @@ function parsePlanMonthDate(value) {
 }
 
 function referenceDate() {
-  return parseISODate(data.generatedAt) || parseISODate(data.report?.to) || todayUTC();
+  return parseISODate(data.report?.to) || parseISODate(data.generatedAt) || todayUTC();
 }
 
 function actualDataDate() {

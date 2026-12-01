@@ -6,7 +6,7 @@ on:
     branches:
       - main
   schedule:
-    - cron: "17 */2 * * *"
+    - cron: "17,47 * * * *"
 
 permissions:
   contents: write
@@ -18,7 +18,19 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  check_freshness:
+    runs-on: ubuntu-latest
+    outputs:
+      should_sync: ${{ steps.check.outputs.should_sync }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check published report freshness
+        id: check
+        run: python scripts/report_freshness.py
+
   sync-report:
+    needs: check_freshness
+    if: needs.check_freshness.outputs.should_sync == 'true'
     runs-on: ubuntu-latest
     env:
       MOP_CALL_SOURCE: mongodb
