@@ -10,10 +10,25 @@ SCRIPTS_DIR = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(SCRIPTS_DIR))
 
 from import_megafon_calls import empty_metric_row  # noqa: E402
-from shared_plan_store import merge_shared_daily_plan_rows, merge_shared_plan_rows  # noqa: E402
+from shared_plan_store import (  # noqa: E402
+    merge_shared_daily_plan_rows,
+    merge_shared_plan_rows,
+    plan_warnings_for_month,
+)
 
 
 class SharedPlanMergeTest(unittest.TestCase):
+    def test_keeps_plan_error_when_current_month_has_no_shared_plan(self) -> None:
+        warning = "Планы не загружены: доступ запрещен"
+        self.assertEqual(
+            plan_warnings_for_month([warning], {"2026-11": {}}, "2026-12"),
+            [warning],
+        )
+        self.assertEqual(
+            plan_warnings_for_month([warning], {"2026-12": {}}, "2026-12"),
+            [],
+        )
+
     def test_merges_duplicate_mop_rows_before_applying_plan(self) -> None:
         fact_by_id = empty_metric_row(
             date(2026, 10, 1),

@@ -698,6 +698,17 @@ def shared_plan_metadata(store: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def plan_warnings_for_month(
+    warnings: list[str], months: dict[str, Any], report_month: str
+) -> list[str]:
+    if report_month not in months:
+        return list(warnings)
+    return [
+        warning for warning in warnings
+        if not str(warning).startswith("Планы не загружены:")
+    ]
+
+
 def apply_store_to_dashboard(store_path: Path, data_path: Path) -> None:
     if not data_path.exists():
         raise SharedPlanError(f"Файл данных dashboard не найден: {data_path}")
@@ -710,12 +721,10 @@ def apply_store_to_dashboard(store_path: Path, data_path: Path) -> None:
     shared_rows = build_shared_plan_rows(store)
     rows = merge_shared_plan_rows(payload, shared_rows)
     merge_shared_daily_plan_rows(payload)
-    if shared_rows:
-        payload["warnings"] = [
-            warning
-            for warning in payload.get("warnings", [])
-            if not str(warning).startswith("Планы не загружены:")
-        ]
+    report_month = str(payload.get("report", {}).get("to") or "")[:7]
+    payload["warnings"] = plan_warnings_for_month(
+        payload.get("warnings", []), store.get("months", {}), report_month
+    )
     payload["sharedPlans"] = shared_plan_metadata(store)
     payload["generatedAt"] = datetime.now().isoformat(timespec="seconds")
     update_filters(payload, rows)
