@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import unittest
 import sys
 from datetime import date
@@ -11,6 +12,7 @@ sys.path.insert(0, str(SCRIPTS_DIR))
 
 from import_megafon_calls import empty_metric_row  # noqa: E402
 from shared_plan_store import (  # noqa: E402
+    build_shared_plan_rows,
     merge_shared_daily_plan_rows,
     merge_shared_plan_rows,
     plan_warnings_for_month,
@@ -18,6 +20,29 @@ from shared_plan_store import (  # noqa: E402
 
 
 class SharedPlanMergeTest(unittest.TestCase):
+    def test_december_plan_is_set_for_active_scoreboard_mops(self) -> None:
+        store_path = Path(__file__).resolve().parents[1] / "manual-data" / "shared-plans.json"
+        store = json.loads(store_path.read_text(encoding="utf-8"))
+        plans = store["months"]["2026-12"]["plans"]
+        self.assertEqual(len(plans), 15)
+        self.assertNotIn("Войнов Данил", {plan["mopName"] for plan in plans})
+        for plan in plans:
+            self.assertEqual(
+                (
+                    plan["meetingsPlan"],
+                    plan["reservationsPlan"],
+                    plan["approvedMortgagesPlan"],
+                    plan["salesPlan"],
+                ),
+                (16, 16, 8, 2),
+            )
+        rows = [
+            row for row in build_shared_plan_rows(store)
+            if row["weekStart"].startswith("2026-12")
+        ]
+        self.assertEqual(len(rows), 60)
+        self.assertEqual(sum(row["meetingsPlan"] for row in rows), 240)
+
     def test_keeps_plan_error_when_current_month_has_no_shared_plan(self) -> None:
         warning = "Планы не загружены: доступ запрещен"
         self.assertEqual(

@@ -172,6 +172,7 @@ const SCOREBOARD_EXCLUDED_MOP_NAMES = [
   'Камболин Александр',
   'Парфенов Владислав',
   'Попова Юлия',
+  'Войнов Данил',
 ];
 const NOVEMBER_2026_SCOREBOARD_EXCLUDED_MOP_NAMES = [
   'Васильев Владимир',
