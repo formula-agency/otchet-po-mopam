@@ -93370,6 +93370,7 @@
       "calledFromPreviousDealIds": [
         "4144",
         "4243",
+        "4970",
         "6651",
         "6783",
         "6828",
@@ -93594,7 +93595,7 @@
           "offerCallsByDate": {},
           "offerCallsCount": 0,
           "stageId": "",
-          "stageName": "0-2 звонка после показа",
+          "stageName": "Дожать на встречу",
           "title": "Юлия",
           "utmSource": "avito"
         },
@@ -93768,11 +93769,11 @@
         },
         {
           "dateCreate": "2026-03-07",
-          "daysWithoutAttempt": 13,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 39,
           "dealId": "4243",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/4243/",
-          "lastCallAttemptDate": "2026-11-21",
+          "lastCallAttemptDate": "2026-12-04",
           "lastSuccessfulCommunicationDate": "2026-10-26",
           "meetingHeld": true,
           "mopId": "",
@@ -94724,11 +94725,11 @@
         },
         {
           "dateCreate": "2026-11-06",
-          "daysWithoutAttempt": 6,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 11,
           "dealId": "7203",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7203/",
-          "lastCallAttemptDate": "2026-11-28",
+          "lastCallAttemptDate": "2026-12-04",
           "lastSuccessfulCommunicationDate": "2026-11-23",
           "meetingHeld": true,
           "mopId": "",
@@ -94738,7 +94739,7 @@
           },
           "offerCallsCount": 1,
           "stageId": "",
-          "stageName": "0-2 звонка после показа",
+          "stageName": "3-7 звонков после показа",
           "title": "Юлия",
           "utmSource": "leadit"
         },
@@ -94792,7 +94793,7 @@
           "offerCallsByDate": {},
           "offerCallsCount": 0,
           "stageId": "",
-          "stageName": "Провести встречу",
+          "stageName": "0-2 звонка после показа",
           "title": "Андрей",
           "utmSource": "leadit"
         },
@@ -94869,7 +94870,7 @@
           "offerCallsByDate": {},
           "offerCallsCount": 0,
           "stageId": "",
-          "stageName": "Провести встречу",
+          "stageName": "0-2 звонка после показа",
           "title": "Зубова Ольга Владимировна",
           "utmSource": "leadit"
         },
