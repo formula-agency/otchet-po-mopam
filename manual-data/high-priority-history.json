@@ -94982,7 +94982,10 @@
       "previousDate": "2026-12-03"
     },
     "2026-12-05": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "7121",
+        "7258"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-12-05",
@@ -95536,24 +95539,6 @@
           "utmSource": "leadit"
         },
         {
-          "dateCreate": "2026-05-04",
-          "daysWithoutAttempt": 2,
-          "daysWithoutCall": 33,
-          "dealId": "5048",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/5048/",
-          "lastCallAttemptDate": "2026-12-03",
-          "lastSuccessfulCommunicationDate": "2026-11-02",
-          "meetingHeld": true,
-          "mopId": "",
-          "mopName": "Аверкиев Дмитрий",
-          "offerCallsByDate": {},
-          "offerCallsCount": 0,
-          "stageId": "",
-          "stageName": "0-2 звонка после показа",
-          "title": "Тимофеев Владислав Михайлович",
-          "utmSource": "leadit"
-        },
-        {
           "dateCreate": "2026-02-26",
           "daysWithoutAttempt": 33,
           "daysWithoutCall": 33,
@@ -95629,11 +95614,11 @@
         },
         {
           "dateCreate": "2026-10-29",
-          "daysWithoutAttempt": 7,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 30,
           "dealId": "7121",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7121/",
-          "lastCallAttemptDate": "2026-11-28",
+          "lastCallAttemptDate": "2026-12-05",
           "lastSuccessfulCommunicationDate": "2026-11-05",
           "meetingHeld": false,
           "mopId": "",
@@ -95871,11 +95856,11 @@
         },
         {
           "dateCreate": "2026-11-10",
-          "daysWithoutAttempt": 1,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 21,
           "dealId": "7258",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7258/",
-          "lastCallAttemptDate": "2026-12-04",
+          "lastCallAttemptDate": "2026-12-05",
           "lastSuccessfulCommunicationDate": "2026-11-14",
           "meetingHeld": false,
           "mopId": "",
@@ -96609,7 +96594,6 @@
         "4278",
         "4616",
         "4736",
-        "5048",
         "5538",
         "5819",
         "5821",
