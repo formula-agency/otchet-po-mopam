@@ -96653,7 +96653,10 @@
       "previousDate": "2026-12-04"
     },
     "2026-12-06": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "6968",
+        "7419"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-12-06",
@@ -96988,11 +96991,11 @@
         },
         {
           "dateCreate": "2026-10-20",
-          "daysWithoutAttempt": 3,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 45,
           "dealId": "6968",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/6968/",
-          "lastCallAttemptDate": "2026-12-03",
+          "lastCallAttemptDate": "2026-12-06",
           "lastSuccessfulCommunicationDate": "2026-10-22",
           "meetingHeld": false,
           "mopId": "",
@@ -98186,26 +98189,6 @@
           "utmSource": "avito"
         },
         {
-          "dateCreate": "2026-11-19",
-          "daysWithoutAttempt": 10,
-          "daysWithoutCall": 10,
-          "dealId": "7419",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7419/",
-          "lastCallAttemptDate": "2026-11-26",
-          "lastSuccessfulCommunicationDate": "2026-11-26",
-          "meetingHeld": true,
-          "mopId": "",
-          "mopName": "Жуков Лев",
-          "offerCallsByDate": {
-            "2026-11-20": 1
-          },
-          "offerCallsCount": 1,
-          "stageId": "",
-          "stageName": "0-2 звонка после показа",
-          "title": "Марат",
-          "utmSource": "leadit"
-        },
-        {
           "dateCreate": "2026-11-24",
           "daysWithoutAttempt": 4,
           "daysWithoutCall": 10,
@@ -98359,7 +98342,6 @@
         "7411",
         "7412",
         "7414",
-        "7419",
         "7426",
         "7427",
         "7444",
