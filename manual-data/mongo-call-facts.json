@@ -25995,10 +25995,10 @@
         "day": "2026-12-07",
         "mopName": "Аверкиев Дмитрий"
       },
-      "airSeconds": 0,
-      "calls": 9,
-      "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "airSeconds": 532,
+      "calls": 7,
+      "successfulTargetCalls": 1,
+      "targetCalls": 2
     },
     {
       "_id": {
@@ -26025,38 +26025,48 @@
         "day": "2026-12-07",
         "mopName": "Григорович Елена"
       },
-      "airSeconds": 0,
-      "calls": 4,
+      "airSeconds": 639,
+      "calls": 3,
       "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "targetCalls": 1
     },
     {
       "_id": {
         "day": "2026-12-07",
         "mopName": "Данчук Марина"
       },
-      "airSeconds": 0,
-      "calls": 12,
+      "airSeconds": 422,
+      "calls": 11,
       "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "targetCalls": 2
     },
     {
       "_id": {
         "day": "2026-12-07",
         "mopName": "Жуков Лев"
       },
-      "airSeconds": 0,
-      "calls": 3,
-      "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "airSeconds": 266,
+      "calls": 4,
+      "successfulTargetCalls": 1,
+      "targetCalls": 1
     },
     {
       "_id": {
         "day": "2026-12-07",
         "mopName": "Зенкова Анастасия"
       },
-      "airSeconds": 844,
-      "calls": 14,
+      "airSeconds": 1068,
+      "calls": 10,
+      "successfulTargetCalls": 2,
+      "targetCalls": 2
+    },
+    {
+      "_id": {
+        "day": "2026-12-07",
+        "mopName": "Кокарев Никита"
+      },
+      "airSeconds": 631,
+      "calls": 2,
       "successfulTargetCalls": 1,
       "targetCalls": 1
     },
@@ -26065,62 +26075,92 @@
         "day": "2026-12-07",
         "mopName": "Погребинский Артем"
       },
-      "airSeconds": 0,
+      "airSeconds": 1012,
       "calls": 10,
-      "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "successfulTargetCalls": 1,
+      "targetCalls": 2
     },
     {
       "_id": {
         "day": "2026-12-07",
         "mopName": "Полстянова Татьяна"
       },
-      "airSeconds": 250,
+      "airSeconds": 1956,
       "calls": 11,
-      "successfulTargetCalls": 1,
-      "targetCalls": 1
+      "successfulTargetCalls": 5,
+      "targetCalls": 8
     },
     {
       "_id": {
         "day": "2026-12-07",
         "mopName": "Султанов Есен"
       },
-      "airSeconds": 0,
-      "calls": 18,
-      "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "airSeconds": 1260,
+      "calls": 10,
+      "successfulTargetCalls": 1,
+      "targetCalls": 5
     },
     {
       "_id": {
         "day": "2026-12-07",
         "mopName": "Устинова Ольга"
       },
-      "airSeconds": 0,
+      "airSeconds": 385,
       "calls": 5,
       "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "targetCalls": 1
     },
     {
       "_id": {
         "day": "2026-12-07",
         "mopName": "Фабрициус Татьяна"
       },
-      "airSeconds": 0,
-      "calls": 6,
+      "airSeconds": 405,
+      "calls": 5,
       "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "targetCalls": 2
     },
     {
       "_id": {
         "day": "2026-12-07",
         "mopName": "Ядрышникова Кристина"
       },
-      "airSeconds": 228,
-      "calls": 20,
+      "airSeconds": 1047,
+      "calls": 19,
+      "successfulTargetCalls": 4,
+      "targetCalls": 6
+    },
+    {
+      "_id": {
+        "day": "2026-12-08",
+        "mopName": "Аверкиев Дмитрий"
+      },
+      "airSeconds": 0,
+      "calls": 0,
       "successfulTargetCalls": 0,
-      "targetCalls": 1
+      "targetCalls": 0
+    },
+    {
+      "_id": {
+        "day": "2026-12-08",
+        "mopName": "Полстянова Татьяна"
+      },
+      "airSeconds": 0,
+      "calls": 0,
+      "successfulTargetCalls": 0,
+      "targetCalls": 0
+    },
+    {
+      "_id": {
+        "day": "2026-12-08",
+        "mopName": "Ядрышникова Кристина"
+      },
+      "airSeconds": 0,
+      "calls": 1,
+      "successfulTargetCalls": 0,
+      "targetCalls": 0
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:00:36+00:00"
+  "updatedAt": "2026-12-08T04:55:56+00:00"
 }
