@@ -16,6 +16,63 @@ from scripts.sync_mop_report import (
 
 
 class CreatedDealCountsTest(unittest.TestCase):
+    def test_signed_sales_follow_registry_month_even_when_bitrix_stage_differs(self) -> None:
+        timezone = ZoneInfo("Asia/Yekaterinburg")
+        window = ReportWindow(
+            datetime(2026, 11, 1, tzinfo=timezone),
+            datetime(2026, 12, 4, 23, tzinfo=timezone),
+        )
+        settings = SimpleNamespace(
+            report_timezone="Asia/Yekaterinburg",
+            bitrix_approved_mortgage_field="UF_DEAL_MORTGAGE_APPROVED",
+            bitrix_stage_field="STAGE_ID",
+            bitrix_success_stage_ids=frozenset({"won"}),
+        )
+        mop_settings = SimpleNamespace(
+            active_deal_category_names=("Льготная ипотека",),
+            deal_date_field="DATE_CREATE",
+            assigned_field="ASSIGNED_BY_ID",
+            approved_mortgage_date_field="DATE_MODIFY",
+        )
+        records = {
+            deal_id: {
+                "ID": deal_id,
+                "CATEGORY_ID": "1",
+                "ASSIGNED_BY_ID": owner,
+                "STAGE_SEMANTIC_ID": stage,
+                "CLOSEDATE": close_date,
+            }
+            for deal_id, owner, stage, close_date in [
+                ("6809", "199", "S", "2026-10-15T05:00:00+05:00"),
+                ("6706", "194", "P", "2026-10-07T05:00:00+05:00"),
+                ("7221", "216", "S", "2026-12-01T05:00:00+05:00"),
+                ("7390", "216", "P", "2026-11-24T05:00:00+05:00"),
+                ("7656", "206", "S", "2026-12-01T05:00:00+05:00"),
+                ("7661", "206", "S", "2026-12-04T05:00:00+05:00"),
+            ]
+        }
+        data = MopReportData()
+
+        with (
+            patch("scripts.sync_mop_report.fetch_deal_category_names", return_value={"1": "Льготная ипотека"}),
+            patch("scripts.sync_mop_report.fetch_deal_list", return_value=list(records.values())),
+            patch("scripts.sync_mop_report.fetch_deals_by_ids_batch", return_value=records),
+            patch("scripts.sync_mop_report.fetch_day_deals", return_value=[]),
+        ):
+            build_deal_metric_facts(data, None, settings, mop_settings, window, [])
+
+        by_month = {
+            month: sum(
+                metrics.sales
+                for day, by_mop in data.daily_facts.items()
+                if day.month == month
+                for metrics in by_mop.values()
+            )
+            for month in (11, 12)
+        }
+        self.assertEqual(by_month, {11: 4, 12: 1})
+        self.assertEqual(data.daily_facts[date(2026, 12, 4)]["id:206"].sales, 1)
+
     def test_november_closed_sales_are_attributed_to_october(self) -> None:
         timezone = ZoneInfo("Asia/Yekaterinburg")
         window = ReportWindow(
@@ -48,6 +105,7 @@ class CreatedDealCountsTest(unittest.TestCase):
         with (
             patch("scripts.sync_mop_report.fetch_deal_category_names", return_value={"1": "Льготная ипотека"}),
             patch("scripts.sync_mop_report.fetch_deal_list", return_value=records),
+            patch("scripts.sync_mop_report.fetch_deals_by_ids_batch", return_value={}),
             patch("scripts.sync_mop_report.fetch_day_deals", return_value=[]),
         ):
             build_deal_metric_facts(data, None, settings, mop_settings, window, [])

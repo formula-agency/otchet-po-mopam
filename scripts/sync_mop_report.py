@@ -211,6 +211,14 @@ MANUAL_SALES_DATE_OVERRIDES = {
     "6853": date(2026, 10, 30),
     "6842": date(2026, 10, 30),
 }
+# Signed sales in the registry whose Bitrix close date or current stage disagrees.
+MANUAL_SIGNED_SALES = {
+    "7656": date(2026, 10, 30),
+    "6809": date(2026, 11, 11),
+    "6706": date(2026, 11, 30),
+    "7221": date(2026, 11, 30),
+    "7390": date(2026, 11, 30),
+}
 MANUAL_MONTHLY_MOP_PLANS = (
     {
         "month_start": date(2026, 6, 1),
@@ -2591,6 +2599,9 @@ def build_deal_metric_facts(
                 deal_records_by_id[f"__missing_deal_id__{missing_deal_id_index}"] = (record, current_date)
 
     for record, current_date in deal_records_by_id.values():
+        deal_id = str(record.get("ID") or "").strip()
+        if deal_id in MANUAL_SIGNED_SALES:
+            continue
         if not resolve_deal_closed(record, settings):
             continue
         event_datetime = parse_bitrix_datetime(record.get(sales_date_field), settings.report_timezone)
@@ -2599,11 +2610,32 @@ def build_deal_metric_facts(
                 f"Продажи: сделка {record.get('ID') or ''} в завершенной стадии без даты завершения пропущена."
             )
             continue
-        deal_id = str(record.get("ID") or "").strip()
         event_date = MANUAL_SALES_DATE_OVERRIDES.get(deal_id, event_datetime.date())
         if event_date < window.start.date() or event_date > window.end.date():
             continue
         add_fact(data, event_date, extract_assigned_user_id(record, mop_settings), "sales", 1)
+
+    signed_sale_ids = [
+        deal_id for deal_id, signed_date in MANUAL_SIGNED_SALES.items()
+        if window.start.date() <= signed_date <= window.end.date()
+    ]
+    if signed_sale_ids:
+        signed_deals = fetch_deals_by_ids_batch(session, settings, signed_sale_ids)
+        for deal_id in signed_sale_ids:
+            record = signed_deals.get(deal_id)
+            if record is None:
+                data.warnings.append(f"Продажи: подписанная сделка {deal_id} не найдена в Bitrix.")
+                continue
+            if category_ids and str(record.get("CATEGORY_ID") or "") not in category_ids:
+                data.warnings.append(f"Продажи: подписанная сделка {deal_id} вне учитываемой воронки.")
+                continue
+            add_fact(
+                data,
+                MANUAL_SIGNED_SALES[deal_id],
+                extract_assigned_user_id(record, mop_settings),
+                "sales",
+                1,
+            )
 
     metric_specs = [
         (
