@@ -101517,24 +101517,6 @@
           "utmSource": "avito"
         },
         {
-          "dateCreate": "2026-10-13",
-          "daysWithoutAttempt": 16,
-          "daysWithoutCall": 56,
-          "dealId": "6865",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/6865/",
-          "lastCallAttemptDate": "2026-11-23",
-          "lastSuccessfulCommunicationDate": "2026-10-14",
-          "meetingHeld": true,
-          "mopId": "",
-          "mopName": "Войнов Данил",
-          "offerCallsByDate": {},
-          "offerCallsCount": 0,
-          "stageId": "",
-          "stageName": "0-2 звонка после показа",
-          "title": "Анастасия",
-          "utmSource": "leadit"
-        },
-        {
           "dateCreate": "2026-09-08",
           "daysWithoutAttempt": 1,
           "daysWithoutCall": 54,
@@ -101667,24 +101649,6 @@
           "utmSource": "leadit"
         },
         {
-          "dateCreate": "2026-10-24",
-          "daysWithoutAttempt": 28,
-          "daysWithoutCall": 42,
-          "dealId": "7046",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7046/",
-          "lastCallAttemptDate": "2026-11-11",
-          "lastSuccessfulCommunicationDate": "2026-10-28",
-          "meetingHeld": false,
-          "mopId": "",
-          "mopName": "Войнов Данил",
-          "offerCallsByDate": {},
-          "offerCallsCount": 0,
-          "stageId": "",
-          "stageName": "Совершить первый контакт",
-          "title": "Богдан",
-          "utmSource": "leadit"
-        },
-        {
           "dateCreate": "2026-10-28",
           "daysWithoutAttempt": 42,
           "daysWithoutCall": 42,
@@ -101700,6 +101664,24 @@
           "stageId": "",
           "stageName": "Дожать на встречу",
           "title": "Анастасия",
+          "utmSource": "leadit"
+        },
+        {
+          "dateCreate": "2026-10-24",
+          "daysWithoutAttempt": 28,
+          "daysWithoutCall": 42,
+          "dealId": "7046",
+          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7046/",
+          "lastCallAttemptDate": "2026-11-11",
+          "lastSuccessfulCommunicationDate": "2026-10-28",
+          "meetingHeld": false,
+          "mopId": "",
+          "mopName": "Устинова Ольга",
+          "offerCallsByDate": {},
+          "offerCallsCount": 0,
+          "stageId": "",
+          "stageName": "Совершить первый контакт",
+          "title": "Богдан",
           "utmSource": "leadit"
         },
         {
@@ -102787,7 +102769,6 @@
         "6762",
         "6773",
         "6774",
-        "6865",
         "6914",
         "7046",
         "7062",
