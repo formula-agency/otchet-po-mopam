@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T09:35:29Z",
+  "updatedAt": "2026-12-09T09:21:34Z",
   "months": {
     "2026-06": {
       "fileName": "restored-from-pages-artifact-2026-06",
@@ -643,26 +643,26 @@
     },
     "2026-12": {
       "fileName": "План на декабрь 2026 (задано вручную)",
-      "publishedAt": "2026-12-03T09:35:29Z",
+      "publishedAt": "2026-12-09T09:21:34Z",
       "managerCount": 15,
       "hasAggregatePlan": false,
       "skippedNames": [],
       "plans": [
-        { "mopName": "Погребинский Артем", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Жуков Лев", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Гавриленко Елена", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Султанов Есен", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Ядрышникова Кристина", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Марина Данчук", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Абоскалова Анна", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Градцеева Елена", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Аверкиев Дмитрий", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Полстянова Татьяна", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Яловая Надежда", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Фабрициус Татьяна", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Устинова Ольга", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Григорович Елена", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 },
-        { "mopName": "Ковалев Иван", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 0 }
+        { "mopName": "Погребинский Артем", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 24000 },
+        { "mopName": "Жуков Лев", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 24000 },
+        { "mopName": "Гавриленко Елена", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 24000 },
+        { "mopName": "Султанов Есен", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 24000 },
+        { "mopName": "Ядрышникова Кристина", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 24000 },
+        { "mopName": "Марина Данчук", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 24000 },
+        { "mopName": "Абоскалова Анна", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 12000 },
+        { "mopName": "Градцеева Елена", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 24000 },
+        { "mopName": "Аверкиев Дмитрий", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 12000 },
+        { "mopName": "Полстянова Татьяна", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 12000 },
+        { "mopName": "Яловая Надежда", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 12000 },
+        { "mopName": "Фабрициус Татьяна", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 12000 },
+        { "mopName": "Устинова Ольга", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 12000 },
+        { "mopName": "Григорович Елена", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 12000 },
+        { "mopName": "Ковалев Иван", "aggregatePlan": false, "salesPlan": 2, "meetingsPlan": 16, "reservationsPlan": 16, "approvedMortgagesPlan": 8, "airTimePlanSeconds": 12000 }
       ]
     }
   }

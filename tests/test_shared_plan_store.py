@@ -24,9 +24,14 @@ class SharedPlanMergeTest(unittest.TestCase):
         store_path = Path(__file__).resolve().parents[1] / "manual-data" / "shared-plans.json"
         store = json.loads(store_path.read_text(encoding="utf-8"))
         plans = store["months"]["2026-12"]["plans"]
+        november_air_plans = {
+            plan["mopName"]: plan["airTimePlanSeconds"]
+            for plan in store["months"]["2026-11"]["plans"]
+        }
         self.assertEqual(len(plans), 15)
         self.assertNotIn("Войнов Данил", {plan["mopName"] for plan in plans})
         for plan in plans:
+            self.assertEqual(plan["airTimePlanSeconds"], november_air_plans[plan["mopName"]])
             self.assertEqual(
                 (
                     plan["meetingsPlan"],
@@ -42,6 +47,11 @@ class SharedPlanMergeTest(unittest.TestCase):
         ]
         self.assertEqual(len(rows), 60)
         self.assertEqual(sum(row["meetingsPlan"] for row in rows), 240)
+        self.assertEqual(sum(row["airTimePlanSeconds"] for row in rows), 4400 * 60)
+        self.assertEqual(
+            sum(row["targetMinutesAfterMeetingPlanSeconds"] for row in rows),
+            1540 * 60,
+        )
 
     def test_keeps_plan_error_when_current_month_has_no_shared_plan(self) -> None:
         warning = "Планы не загружены: доступ запрещен"
