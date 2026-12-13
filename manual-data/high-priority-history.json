@@ -107468,7 +107468,9 @@
       "previousDate": "2026-12-11"
     },
     "2026-12-13": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "7538"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-12-13",
@@ -108408,11 +108410,11 @@
         },
         {
           "dateCreate": "2026-11-24",
-          "daysWithoutAttempt": 5,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 19,
           "dealId": "7538",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7538/",
-          "lastCallAttemptDate": "2026-12-08",
+          "lastCallAttemptDate": "2026-12-13",
           "lastSuccessfulCommunicationDate": "2026-11-24",
           "meetingHeld": false,
           "mopId": "",
@@ -108478,6 +108480,26 @@
           "stageId": "",
           "stageName": "Провести встречу",
           "title": "Ольга",
+          "utmSource": "leadit"
+        },
+        {
+          "dateCreate": "2026-08-24",
+          "daysWithoutAttempt": 18,
+          "daysWithoutCall": 18,
+          "dealId": "6048",
+          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/6048/",
+          "lastCallAttemptDate": "2026-11-25",
+          "lastSuccessfulCommunicationDate": "2026-11-25",
+          "meetingHeld": false,
+          "mopId": "",
+          "mopName": "Марина Данчук",
+          "offerCallsByDate": {
+            "2026-11-25": 1
+          },
+          "offerCallsCount": 1,
+          "stageId": "",
+          "stageName": "Дожать на встречу",
+          "title": "Светлана",
           "utmSource": "leadit"
         },
         {
@@ -109009,6 +109031,7 @@
         "7725"
       ],
       "newOverdueDealIds": [
+        "6048",
         "7545"
       ],
       "previousDate": "2026-12-12"

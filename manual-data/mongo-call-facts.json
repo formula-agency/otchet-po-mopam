@@ -26809,8 +26809,48 @@
       "calls": 0,
       "successfulTargetCalls": 0,
       "targetCalls": 0
+    },
+    {
+      "_id": {
+        "day": "2026-12-13",
+        "mopName": "Абоскалова Анна"
+      },
+      "airSeconds": 78,
+      "calls": 2,
+      "successfulTargetCalls": 0,
+      "targetCalls": 1
+    },
+    {
+      "_id": {
+        "day": "2026-12-13",
+        "mopName": "Градцева Елена"
+      },
+      "airSeconds": 1720,
+      "calls": 3,
+      "successfulTargetCalls": 1,
+      "targetCalls": 2
+    },
+    {
+      "_id": {
+        "day": "2026-12-13",
+        "mopName": "Григорович Елена"
+      },
+      "airSeconds": 0,
+      "calls": 0,
+      "successfulTargetCalls": 0,
+      "targetCalls": 0
+    },
+    {
+      "_id": {
+        "day": "2026-12-13",
+        "mopName": "Фабрициус Татьяна"
+      },
+      "airSeconds": 454,
+      "calls": 2,
+      "successfulTargetCalls": 0,
+      "targetCalls": 1
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T19:15:07+00:00"
+  "updatedAt": "2026-12-13T08:02:46+00:00"
 }
