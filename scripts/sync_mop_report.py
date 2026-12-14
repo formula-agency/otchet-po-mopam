@@ -165,6 +165,7 @@ DEFAULT_INCLUDED_MOPS = (
     "Устинова Ольга",
     "Григорович Елена",
     "Ковалев Иван",
+    "Кокарев Никита",
 )
 DEFAULT_MOP_NAMES_BY_ID = {
     "39": "Погребинский Артем",
@@ -193,6 +194,7 @@ DEFAULT_MOP_NAMES_BY_ID = {
     "227": "Устинова Ольга",
     "228": "Григорович Елена",
     "229": "Ковалев Иван",
+    "233": "Кокарев Никита",
 }
 DEFAULT_ACTIVE_DEAL_CATEGORY_NAMES = ("Новостройки",)
 MANUAL_SALES_DATE_OVERRIDES = {
