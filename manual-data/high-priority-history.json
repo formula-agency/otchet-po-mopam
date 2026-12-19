@@ -116532,7 +116532,9 @@
       "previousDate": "2026-12-17"
     },
     "2026-12-19": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "6774"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-12-19",
@@ -116775,11 +116777,11 @@
         },
         {
           "dateCreate": "2026-10-05",
-          "daysWithoutAttempt": 2,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 40,
           "dealId": "6774",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/6774/",
-          "lastCallAttemptDate": "2026-12-17",
+          "lastCallAttemptDate": "2026-12-19",
           "lastSuccessfulCommunicationDate": "2026-11-09",
           "meetingHeld": false,
           "mopId": "",
@@ -117477,7 +117479,7 @@
           "offerCallsByDate": {},
           "offerCallsCount": 0,
           "stageId": "",
-          "stageName": "Дожать на встречу",
+          "stageName": "Провести встречу",
           "title": "Сергей",
           "utmSource": "leadit"
         },
