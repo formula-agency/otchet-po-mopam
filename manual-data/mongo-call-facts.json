@@ -27813,6 +27813,16 @@
     {
       "_id": {
         "day": "2026-12-20",
+        "mopName": "Данчук Марина"
+      },
+      "airSeconds": 0,
+      "calls": 1,
+      "successfulTargetCalls": 0,
+      "targetCalls": 0
+    },
+    {
+      "_id": {
+        "day": "2026-12-20",
         "mopName": "Ядрышникова Кристина"
       },
       "airSeconds": 0,
@@ -27822,5 +27832,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T00:28:35+00:00"
+  "updatedAt": "2026-12-20T05:33:32+00:00"
 }
