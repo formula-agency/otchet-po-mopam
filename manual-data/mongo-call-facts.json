@@ -27833,6 +27833,16 @@
     {
       "_id": {
         "day": "2026-12-20",
+        "mopName": "Борисова Галина"
+      },
+      "airSeconds": 0,
+      "calls": 1,
+      "successfulTargetCalls": 0,
+      "targetCalls": 0
+    },
+    {
+      "_id": {
+        "day": "2026-12-20",
         "mopName": "Градцева Елена"
       },
       "airSeconds": 0,
@@ -27857,6 +27867,16 @@
       },
       "airSeconds": 0,
       "calls": 1,
+      "successfulTargetCalls": 0,
+      "targetCalls": 0
+    },
+    {
+      "_id": {
+        "day": "2026-12-20",
+        "mopName": "Жуков Лев"
+      },
+      "airSeconds": 0,
+      "calls": 0,
       "successfulTargetCalls": 0,
       "targetCalls": 0
     },
@@ -27902,5 +27922,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T16:09:42+00:00"
+  "updatedAt": "2026-12-20T20:02:42+00:00"
 }
