@@ -118095,6 +118095,7 @@
         "7255",
         "7506",
         "7580",
+        "7586",
         "7696"
       ],
       "calledFromPreviousEvaluated": true,
@@ -119226,24 +119227,6 @@
           "utmSource": "leadit"
         },
         {
-          "dateCreate": "2026-11-26",
-          "daysWithoutAttempt": 16,
-          "daysWithoutCall": 16,
-          "dealId": "7586",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7586/",
-          "lastCallAttemptDate": "2026-12-04",
-          "lastSuccessfulCommunicationDate": "2026-12-04",
-          "meetingHeld": false,
-          "mopId": "",
-          "mopName": "Абоскалова Анна",
-          "offerCallsByDate": {},
-          "offerCallsCount": 0,
-          "stageId": "",
-          "stageName": "Дожать на встречу",
-          "title": "Алла",
-          "utmSource": "avito"
-        },
-        {
           "dateCreate": "2026-12-04",
           "daysWithoutAttempt": 5,
           "daysWithoutCall": 16,
@@ -119574,7 +119557,6 @@
         "7538",
         "7542",
         "7551",
-        "7586",
         "7588",
         "7595",
         "7598",

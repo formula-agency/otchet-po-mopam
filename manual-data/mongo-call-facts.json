@@ -27815,10 +27815,10 @@
         "day": "2026-12-20",
         "mopName": "Абоскалова Анна"
       },
-      "airSeconds": 0,
-      "calls": 0,
+      "airSeconds": 564,
+      "calls": 2,
       "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "targetCalls": 1
     },
     {
       "_id": {
@@ -27902,5 +27902,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T11:09:47+00:00"
+  "updatedAt": "2026-12-20T16:09:42+00:00"
 }
