@@ -118090,7 +118090,13 @@
       "previousDate": "2026-12-18"
     },
     "2026-12-20": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "5989",
+        "7255",
+        "7506",
+        "7580",
+        "7696"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-12-20",
@@ -118386,26 +118392,6 @@
           "stageId": "",
           "stageName": "Дожать на встречу",
           "title": "Николай",
-          "utmSource": "leadit"
-        },
-        {
-          "dateCreate": "2026-08-19",
-          "daysWithoutAttempt": 18,
-          "daysWithoutCall": 40,
-          "dealId": "5989",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/5989/",
-          "lastCallAttemptDate": "2026-12-02",
-          "lastSuccessfulCommunicationDate": "2026-11-10",
-          "meetingHeld": false,
-          "mopId": "",
-          "mopName": "Яловая Надежда",
-          "offerCallsByDate": {
-            "2026-10-30": 1
-          },
-          "offerCallsCount": 1,
-          "stageId": "",
-          "stageName": "Дожать на встречу",
-          "title": "Эдуард",
           "utmSource": "leadit"
         },
         {
@@ -118987,11 +118973,11 @@
         },
         {
           "dateCreate": "2026-11-23",
-          "daysWithoutAttempt": 19,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 19,
           "dealId": "7506",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7506/",
-          "lastCallAttemptDate": "2026-12-01",
+          "lastCallAttemptDate": "2026-12-20",
           "lastSuccessfulCommunicationDate": "2026-12-01",
           "meetingHeld": false,
           "mopId": "",
@@ -119094,30 +119080,12 @@
           "utmSource": "leadit"
         },
         {
-          "dateCreate": "2026-11-10",
-          "daysWithoutAttempt": 17,
-          "daysWithoutCall": 18,
-          "dealId": "7255",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7255/",
-          "lastCallAttemptDate": "2026-12-03",
-          "lastSuccessfulCommunicationDate": "2026-12-02",
-          "meetingHeld": false,
-          "mopId": "",
-          "mopName": "Яловая Надежда",
-          "offerCallsByDate": {},
-          "offerCallsCount": 0,
-          "stageId": "",
-          "stageName": "Дожать на встречу",
-          "title": "Марина",
-          "utmSource": "leadit"
-        },
-        {
           "dateCreate": "2026-12-02",
-          "daysWithoutAttempt": 17,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 18,
           "dealId": "7696",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7696/",
-          "lastCallAttemptDate": "2026-12-03",
+          "lastCallAttemptDate": "2026-12-20",
           "lastSuccessfulCommunicationDate": "2026-12-02",
           "meetingHeld": false,
           "mopId": "",
@@ -119237,24 +119205,6 @@
           "stageId": "",
           "stageName": "Дожать на встречу",
           "title": "Анна",
-          "utmSource": "leadit"
-        },
-        {
-          "dateCreate": "2026-11-26",
-          "daysWithoutAttempt": 17,
-          "daysWithoutCall": 17,
-          "dealId": "7580",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7580/",
-          "lastCallAttemptDate": "2026-12-03",
-          "lastSuccessfulCommunicationDate": "2026-12-03",
-          "meetingHeld": false,
-          "mopId": "",
-          "mopName": "Яловая Надежда",
-          "offerCallsByDate": {},
-          "offerCallsCount": 0,
-          "stageId": "",
-          "stageName": "Провести встречу",
-          "title": "Азиза",
           "utmSource": "leadit"
         },
         {
@@ -119589,7 +119539,6 @@
         "5819",
         "5821",
         "5920",
-        "5989",
         "6048",
         "6052",
         "6082",
@@ -119612,7 +119561,6 @@
         "7128",
         "7170",
         "7202",
-        "7255",
         "7287",
         "7335",
         "7396",
@@ -119626,7 +119574,6 @@
         "7538",
         "7542",
         "7551",
-        "7580",
         "7586",
         "7588",
         "7595",
