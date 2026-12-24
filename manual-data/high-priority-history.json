@@ -124072,7 +124072,10 @@
       "previousDate": "2026-12-22"
     },
     "2026-12-24": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "6774",
+        "7668"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-12-24",
@@ -124820,11 +124823,11 @@
         },
         {
           "dateCreate": "2026-12-01",
-          "daysWithoutAttempt": 1,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 22,
           "dealId": "7668",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7668/",
-          "lastCallAttemptDate": "2026-12-23",
+          "lastCallAttemptDate": "2026-12-24",
           "lastSuccessfulCommunicationDate": "2026-12-02",
           "meetingHeld": false,
           "mopId": "",
@@ -125592,11 +125595,29 @@
         },
         {
           "dateCreate": "2026-12-16",
-          "daysWithoutAttempt": 7,
+          "daysWithoutAttempt": 3,
+          "daysWithoutCall": 8,
+          "dealId": "7928",
+          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7928/",
+          "lastCallAttemptDate": "2026-12-21",
+          "lastSuccessfulCommunicationDate": "2026-12-16",
+          "meetingHeld": true,
+          "mopId": "",
+          "mopName": "Гавриленко Елена",
+          "offerCallsByDate": {},
+          "offerCallsCount": 0,
+          "stageId": "",
+          "stageName": "0-2 звонка после показа",
+          "title": "Неля",
+          "utmSource": "leadit"
+        },
+        {
+          "dateCreate": "2026-12-16",
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 8,
           "dealId": "7924",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7924/",
-          "lastCallAttemptDate": "2026-12-17",
+          "lastCallAttemptDate": "2026-12-24",
           "lastSuccessfulCommunicationDate": "2026-12-16",
           "meetingHeld": true,
           "mopId": "",
@@ -125622,7 +125643,7 @@
           "offerCallsByDate": {},
           "offerCallsCount": 0,
           "stageId": "",
-          "stageName": "Провести встречу",
+          "stageName": "0-2 звонка после показа",
           "title": "Анжела",
           "utmSource": "leadit"
         }
@@ -125713,6 +125734,7 @@
       "newOverdueDealIds": [
         "7487",
         "7924",
+        "7928",
         "7940"
       ],
       "previousDate": "2026-12-23"
