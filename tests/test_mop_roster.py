@@ -26,6 +26,7 @@ class MopRosterTest(unittest.TestCase):
             "Григорович Елена": "228",
             "Ковалев Иван": "229",
             "Кокарев Никита": "233",
+            "Шнайдер Анастасия": "236",
         }
         for name, user_id in expected.items():
             self.assertIn(name, DEFAULT_INCLUDED_MOPS)
