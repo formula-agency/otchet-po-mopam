@@ -125668,7 +125668,9 @@
     },
     "2026-12-25": {
       "calledFromPreviousDealIds": [
+        "4462",
         "6676",
+        "7121",
         "7668",
         "7928"
       ],
@@ -125858,11 +125860,11 @@
         },
         {
           "dateCreate": "2026-10-29",
-          "daysWithoutAttempt": 8,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 50,
           "dealId": "7121",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7121/",
-          "lastCallAttemptDate": "2026-12-17",
+          "lastCallAttemptDate": "2026-12-25",
           "lastSuccessfulCommunicationDate": "2026-11-05",
           "meetingHeld": false,
           "mopId": "",
@@ -126433,24 +126435,6 @@
           "utmSource": "leadit"
         },
         {
-          "dateCreate": "2026-12-01",
-          "daysWithoutAttempt": 0,
-          "daysWithoutCall": 23,
-          "dealId": "7668",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7668/",
-          "lastCallAttemptDate": "2026-12-25",
-          "lastSuccessfulCommunicationDate": "2026-12-02",
-          "meetingHeld": false,
-          "mopId": "",
-          "mopName": "Аверкиев Дмитрий",
-          "offerCallsByDate": {},
-          "offerCallsCount": 0,
-          "stageId": "",
-          "stageName": "Дожать на встречу",
-          "title": "Алексей",
-          "utmSource": "leadit"
-        },
-        {
           "dateCreate": "2026-09-01",
           "daysWithoutAttempt": 3,
           "daysWithoutCall": 23,
@@ -126726,11 +126710,11 @@
         },
         {
           "dateCreate": "2026-03-27",
-          "daysWithoutAttempt": 18,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 18,
           "dealId": "4462",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/4462/",
-          "lastCallAttemptDate": "2026-12-07",
+          "lastCallAttemptDate": "2026-12-25",
           "lastSuccessfulCommunicationDate": "2026-12-07",
           "meetingHeld": false,
           "mopId": "",
@@ -127185,26 +127169,6 @@
           "utmSource": "leadit"
         },
         {
-          "dateCreate": "2026-12-07",
-          "daysWithoutAttempt": 15,
-          "daysWithoutCall": 15,
-          "dealId": "7759",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7759/",
-          "lastCallAttemptDate": "2026-12-10",
-          "lastSuccessfulCommunicationDate": "2026-12-10",
-          "meetingHeld": true,
-          "mopId": "",
-          "mopName": "Шнайдер Анастасия",
-          "offerCallsByDate": {
-            "2026-12-10": 1
-          },
-          "offerCallsCount": 1,
-          "stageId": "",
-          "stageName": "Совершить первый контакт",
-          "title": "Флиса",
-          "utmSource": "leadit"
-        },
-        {
           "dateCreate": "2026-11-12",
           "daysWithoutAttempt": 2,
           "daysWithoutCall": 14,
@@ -127372,11 +127336,11 @@
         },
         {
           "dateCreate": "2026-12-03",
-          "daysWithoutAttempt": 1,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 8,
           "dealId": "7723",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7723/",
-          "lastCallAttemptDate": "2026-12-24",
+          "lastCallAttemptDate": "2026-12-25",
           "lastSuccessfulCommunicationDate": "2026-12-17",
           "meetingHeld": true,
           "mopId": "",
@@ -127440,26 +127404,6 @@
           "stageId": "",
           "stageName": "Провести встречу",
           "title": "Ника",
-          "utmSource": "leadit"
-        },
-        {
-          "dateCreate": "2026-11-06",
-          "daysWithoutAttempt": 2,
-          "daysWithoutCall": 8,
-          "dealId": "7203",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7203/",
-          "lastCallAttemptDate": "2026-12-23",
-          "lastSuccessfulCommunicationDate": "2026-12-17",
-          "meetingHeld": true,
-          "mopId": "",
-          "mopName": "Султанов Есен",
-          "offerCallsByDate": {
-            "2026-11-21": 1
-          },
-          "offerCallsCount": 1,
-          "stageId": "",
-          "stageName": "Согласовать объект",
-          "title": "Юлия",
           "utmSource": "leadit"
         },
         {
@@ -127577,7 +127521,6 @@
         "7638",
         "7640",
         "7649",
-        "7668",
         "7672",
         "7680",
         "7696",
@@ -127606,7 +127549,6 @@
         "4736",
         "6112",
         "7198",
-        "7203",
         "7292",
         "7374",
         "7376",
@@ -127617,7 +127559,6 @@
         "7647",
         "7723",
         "7745",
-        "7759",
         "7806",
         "7812",
         "7907",
