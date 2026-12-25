@@ -28505,20 +28505,20 @@
         "day": "2026-12-25",
         "mopName": "Абоскалова Анна"
       },
-      "airSeconds": 81,
+      "airSeconds": 446,
       "calls": 15,
       "successfulTargetCalls": 0,
-      "targetCalls": 1
+      "targetCalls": 3
     },
     {
       "_id": {
         "day": "2026-12-25",
         "mopName": "Аверкиев Дмитрий"
       },
-      "airSeconds": 0,
-      "calls": 12,
+      "airSeconds": 276,
+      "calls": 13,
       "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "targetCalls": 1
     },
     {
       "_id": {
@@ -28536,7 +28536,7 @@
         "mopName": "Градцева Елена"
       },
       "airSeconds": 154,
-      "calls": 7,
+      "calls": 6,
       "successfulTargetCalls": 0,
       "targetCalls": 2
     },
@@ -28585,10 +28585,10 @@
         "day": "2026-12-25",
         "mopName": "Полстянова Татьяна"
       },
-      "airSeconds": 538,
+      "airSeconds": 629,
       "calls": 17,
-      "successfulTargetCalls": 1,
-      "targetCalls": 2
+      "successfulTargetCalls": 2,
+      "targetCalls": 3
     },
     {
       "_id": {
@@ -28615,12 +28615,12 @@
         "day": "2026-12-25",
         "mopName": "Ядрышникова Кристина"
       },
-      "airSeconds": 129,
+      "airSeconds": 707,
       "calls": 12,
       "successfulTargetCalls": 0,
-      "targetCalls": 1
+      "targetCalls": 2
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T14:41:33+00:00"
+  "updatedAt": "2026-12-25T20:17:48+00:00"
 }
