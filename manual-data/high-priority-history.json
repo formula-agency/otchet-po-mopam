@@ -125667,7 +125667,11 @@
       "previousDate": "2026-12-23"
     },
     "2026-12-25": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "6676",
+        "7668",
+        "7928"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-12-25",
@@ -125889,27 +125893,6 @@
           "utmSource": "leadit"
         },
         {
-          "dateCreate": "2026-09-29",
-          "daysWithoutAttempt": 2,
-          "daysWithoutCall": 46,
-          "dealId": "6676",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/6676/",
-          "lastCallAttemptDate": "2026-12-23",
-          "lastSuccessfulCommunicationDate": "2026-11-09",
-          "meetingHeld": false,
-          "mopId": "",
-          "mopName": "Гавриленко Елена",
-          "offerCallsByDate": {
-            "2026-09-29": 1,
-            "2026-09-30": 1
-          },
-          "offerCallsCount": 2,
-          "stageId": "",
-          "stageName": "Дожать на встречу",
-          "title": "Валентина",
-          "utmSource": "leadit"
-        },
-        {
           "dateCreate": "2026-10-29",
           "daysWithoutAttempt": 3,
           "daysWithoutCall": 45,
@@ -126077,6 +126060,24 @@
           "stageName": "Дожать на встречу",
           "title": "Джони",
           "utmSource": "avito"
+        },
+        {
+          "dateCreate": "2026-11-20",
+          "daysWithoutAttempt": 32,
+          "daysWithoutCall": 35,
+          "dealId": "7455",
+          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7455/",
+          "lastCallAttemptDate": "2026-11-23",
+          "lastSuccessfulCommunicationDate": "",
+          "meetingHeld": false,
+          "mopId": "",
+          "mopName": "Ядрышникова Кристина",
+          "offerCallsByDate": {},
+          "offerCallsCount": 0,
+          "stageId": "",
+          "stageName": "Совершить первый контакт",
+          "title": "Лариса",
+          "utmSource": "leadit"
         },
         {
           "dateCreate": "2026-11-23",
@@ -126379,11 +126380,11 @@
         },
         {
           "dateCreate": "2026-12-01",
-          "daysWithoutAttempt": 1,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 23,
           "dealId": "7668",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7668/",
-          "lastCallAttemptDate": "2026-12-24",
+          "lastCallAttemptDate": "2026-12-25",
           "lastSuccessfulCommunicationDate": "2026-12-02",
           "meetingHeld": false,
           "mopId": "",
@@ -127225,11 +127226,11 @@
         },
         {
           "dateCreate": "2026-12-16",
-          "daysWithoutAttempt": 4,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 9,
           "dealId": "7928",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7928/",
-          "lastCallAttemptDate": "2026-12-21",
+          "lastCallAttemptDate": "2026-12-25",
           "lastSuccessfulCommunicationDate": "2026-12-16",
           "meetingHeld": true,
           "mopId": "",
@@ -127447,7 +127448,6 @@
         "6273",
         "6545",
         "6628",
-        "6676",
         "6749",
         "6773",
         "6774",
@@ -127516,6 +127516,7 @@
         "7292",
         "7374",
         "7387",
+        "7455",
         "7599",
         "7647",
         "7723",
