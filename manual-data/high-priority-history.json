@@ -129454,24 +129454,6 @@
           "utmSource": "leadit"
         },
         {
-          "dateCreate": "2026-12-17",
-          "daysWithoutAttempt": 8,
-          "daysWithoutCall": 9,
-          "dealId": "7959",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7959/",
-          "lastCallAttemptDate": "2026-12-18",
-          "lastSuccessfulCommunicationDate": "",
-          "meetingHeld": true,
-          "mopId": "",
-          "mopName": "Ядрышникова Кристина",
-          "offerCallsByDate": {},
-          "offerCallsCount": 0,
-          "stageId": "",
-          "stageName": "0-2 звонка после показа",
-          "title": "Марина",
-          "utmSource": "leadit"
-        },
-        {
           "dateCreate": "2026-12-18",
           "daysWithoutAttempt": 7,
           "daysWithoutCall": 8,
@@ -129585,8 +129567,7 @@
         "7907",
         "7924",
         "7928",
-        "7940",
-        "7959"
+        "7940"
       ],
       "newOverdueDealIds": [
         "5332",
