@@ -127567,7 +127567,10 @@
       "previousDate": "2026-12-24"
     },
     "2026-12-26": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "7455",
+        "7959"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-12-26",
@@ -128010,24 +128013,6 @@
           "stageName": "Дожать на встречу",
           "title": "Джони",
           "utmSource": "avito"
-        },
-        {
-          "dateCreate": "2026-11-20",
-          "daysWithoutAttempt": 33,
-          "daysWithoutCall": 36,
-          "dealId": "7455",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7455/",
-          "lastCallAttemptDate": "2026-11-23",
-          "lastSuccessfulCommunicationDate": "",
-          "meetingHeld": false,
-          "mopId": "",
-          "mopName": "Ядрышникова Кристина",
-          "offerCallsByDate": {},
-          "offerCallsCount": 0,
-          "stageId": "",
-          "stageName": "Совершить первый контакт",
-          "title": "Лариса",
-          "utmSource": "leadit"
         },
         {
           "dateCreate": "2026-11-23",
@@ -129411,6 +129396,26 @@
           "utmSource": "leadit"
         },
         {
+          "dateCreate": "2026-11-06",
+          "daysWithoutAttempt": 3,
+          "daysWithoutCall": 9,
+          "dealId": "7203",
+          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7203/",
+          "lastCallAttemptDate": "2026-12-23",
+          "lastSuccessfulCommunicationDate": "2026-12-17",
+          "meetingHeld": true,
+          "mopId": "",
+          "mopName": "Султанов Есен",
+          "offerCallsByDate": {
+            "2026-11-21": 1
+          },
+          "offerCallsCount": 1,
+          "stageId": "",
+          "stageName": "Согласовать объект",
+          "title": "Юлия",
+          "utmSource": "leadit"
+        },
+        {
           "dateCreate": "2026-12-15",
           "daysWithoutAttempt": 9,
           "daysWithoutCall": 9,
@@ -129534,7 +129539,6 @@
         "7411",
         "7424",
         "7440",
-        "7455",
         "7487",
         "7505",
         "7506",
@@ -129586,6 +129590,7 @@
       ],
       "newOverdueDealIds": [
         "5332",
+        "7203",
         "7452",
         "7818",
         "7829",
