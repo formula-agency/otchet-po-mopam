@@ -28619,8 +28619,28 @@
       "calls": 12,
       "successfulTargetCalls": 0,
       "targetCalls": 2
+    },
+    {
+      "_id": {
+        "day": "2026-12-26",
+        "mopName": "Абоскалова Анна"
+      },
+      "airSeconds": 330,
+      "calls": 1,
+      "successfulTargetCalls": 0,
+      "targetCalls": 1
+    },
+    {
+      "_id": {
+        "day": "2026-12-26",
+        "mopName": "Ядрышникова Кристина"
+      },
+      "airSeconds": 0,
+      "calls": 1,
+      "successfulTargetCalls": 0,
+      "targetCalls": 0
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T00:16:24+00:00"
+  "updatedAt": "2026-12-26T06:03:37+00:00"
 }
