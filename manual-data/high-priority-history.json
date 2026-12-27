@@ -131574,6 +131574,24 @@
           "utmSource": "leadit"
         },
         {
+          "dateCreate": "2026-11-03",
+          "daysWithoutAttempt": 8,
+          "daysWithoutCall": 8,
+          "dealId": "7166",
+          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7166/",
+          "lastCallAttemptDate": "2026-12-19",
+          "lastSuccessfulCommunicationDate": "2026-12-19",
+          "meetingHeld": true,
+          "mopId": "",
+          "mopName": "Аверкиев Дмитрий",
+          "offerCallsByDate": {},
+          "offerCallsCount": 0,
+          "stageId": "",
+          "stageName": "Провести встречу",
+          "title": "Ирина",
+          "utmSource": "avito"
+        },
+        {
           "dateCreate": "2026-12-10",
           "daysWithoutAttempt": 3,
           "daysWithoutCall": 8,
@@ -131734,6 +131752,7 @@
         "7981"
       ],
       "newOverdueDealIds": [
+        "7166",
         "7408",
         "7817",
         "7846",
