@@ -129582,7 +129582,12 @@
       "previousDate": "2026-12-25"
     },
     "2026-12-27": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "7538",
+        "7640",
+        "7709",
+        "7902"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-12-27",
@@ -130046,11 +130051,11 @@
         },
         {
           "dateCreate": "2026-11-24",
-          "daysWithoutAttempt": 4,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 33,
           "dealId": "7538",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7538/",
-          "lastCallAttemptDate": "2026-12-23",
+          "lastCallAttemptDate": "2026-12-27",
           "lastSuccessfulCommunicationDate": "2026-11-24",
           "meetingHeld": false,
           "mopId": "",
@@ -130435,11 +130440,11 @@
         },
         {
           "dateCreate": "2026-12-03",
-          "daysWithoutAttempt": 4,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 24,
           "dealId": "7709",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7709/",
-          "lastCallAttemptDate": "2026-12-23",
+          "lastCallAttemptDate": "2026-12-27",
           "lastSuccessfulCommunicationDate": "",
           "meetingHeld": false,
           "mopId": "",
@@ -130559,24 +130564,6 @@
           "stageId": "",
           "stageName": "Дожать на встречу",
           "title": "Алёна",
-          "utmSource": "leadit"
-        },
-        {
-          "dateCreate": "2026-11-30",
-          "daysWithoutAttempt": 23,
-          "daysWithoutCall": 23,
-          "dealId": "7640",
-          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7640/",
-          "lastCallAttemptDate": "2026-12-04",
-          "lastSuccessfulCommunicationDate": "2026-12-04",
-          "meetingHeld": true,
-          "mopId": "",
-          "mopName": "Фабрициус Татьяна",
-          "offerCallsByDate": {},
-          "offerCallsCount": 0,
-          "stageId": "",
-          "stageName": "0-2 звонка после показа",
-          "title": "Кирилл",
           "utmSource": "leadit"
         },
         {
@@ -131319,11 +131306,11 @@
         },
         {
           "dateCreate": "2026-12-15",
-          "daysWithoutAttempt": 4,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 12,
           "dealId": "7902",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7902/",
-          "lastCallAttemptDate": "2026-12-23",
+          "lastCallAttemptDate": "2026-12-27",
           "lastSuccessfulCommunicationDate": "2026-12-15",
           "meetingHeld": true,
           "mopId": "",
@@ -131587,7 +131574,7 @@
           "offerCallsByDate": {},
           "offerCallsCount": 0,
           "stageId": "",
-          "stageName": "Провести встречу",
+          "stageName": "0-2 звонка после показа",
           "title": "Ирина",
           "utmSource": "avito"
         },
@@ -131715,7 +131702,6 @@
         "7603",
         "7618",
         "7638",
-        "7640",
         "7647",
         "7649",
         "7672",
