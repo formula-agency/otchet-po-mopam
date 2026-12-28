@@ -28806,7 +28806,7 @@
         "mopName": "Абоскалова Анна"
       },
       "airSeconds": 0,
-      "calls": 2,
+      "calls": 6,
       "successfulTargetCalls": 0,
       "targetCalls": 0
     },
@@ -28815,10 +28815,10 @@
         "day": "2026-12-28",
         "mopName": "Аверкиев Дмитрий"
       },
-      "airSeconds": 0,
-      "calls": 1,
+      "airSeconds": 747,
+      "calls": 3,
       "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "targetCalls": 1
     },
     {
       "_id": {
@@ -28845,10 +28845,10 @@
         "day": "2026-12-28",
         "mopName": "Григорович Елена"
       },
-      "airSeconds": 891,
-      "calls": 2,
-      "successfulTargetCalls": 0,
-      "targetCalls": 1
+      "airSeconds": 3103,
+      "calls": 7,
+      "successfulTargetCalls": 2,
+      "targetCalls": 4
     },
     {
       "_id": {
@@ -28856,7 +28856,17 @@
         "mopName": "Данчук Марина"
       },
       "airSeconds": 0,
-      "calls": 4,
+      "calls": 9,
+      "successfulTargetCalls": 0,
+      "targetCalls": 0
+    },
+    {
+      "_id": {
+        "day": "2026-12-28",
+        "mopName": "Зенкова Анастасия"
+      },
+      "airSeconds": 0,
+      "calls": 3,
       "successfulTargetCalls": 0,
       "targetCalls": 0
     },
@@ -28865,10 +28875,10 @@
         "day": "2026-12-28",
         "mopName": "Полстянова Татьяна"
       },
-      "airSeconds": 0,
-      "calls": 5,
-      "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "airSeconds": 415,
+      "calls": 6,
+      "successfulTargetCalls": 1,
+      "targetCalls": 1
     },
     {
       "_id": {
@@ -28885,22 +28895,22 @@
         "day": "2026-12-28",
         "mopName": "Фабрициус Татьяна"
       },
-      "airSeconds": 396,
-      "calls": 2,
+      "airSeconds": 1008,
+      "calls": 6,
       "successfulTargetCalls": 0,
-      "targetCalls": 1
+      "targetCalls": 2
     },
     {
       "_id": {
         "day": "2026-12-28",
         "mopName": "Ядрышникова Кристина"
       },
-      "airSeconds": 0,
+      "airSeconds": 836,
       "calls": 4,
       "successfulTargetCalls": 0,
-      "targetCalls": 0
+      "targetCalls": 1
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T10:25:39+00:00"
+  "updatedAt": "2026-12-28T21:03:06+00:00"
 }
