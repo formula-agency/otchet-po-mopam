@@ -27946,7 +27946,7 @@
         "mopName": "Борисова Галина"
       },
       "airSeconds": 0,
-      "calls": 2,
+      "calls": 3,
       "successfulTargetCalls": 0,
       "targetCalls": 0
     },
@@ -27956,7 +27956,7 @@
         "mopName": "Гавриленко Елена"
       },
       "airSeconds": 2310,
-      "calls": 10,
+      "calls": 9,
       "successfulTargetCalls": 3,
       "targetCalls": 4
     },
@@ -27975,10 +27975,10 @@
         "day": "2026-12-21",
         "mopName": "Григорович Елена"
       },
-      "airSeconds": 92,
+      "airSeconds": 670,
       "calls": 7,
       "successfulTargetCalls": 0,
-      "targetCalls": 1
+      "targetCalls": 2
     },
     {
       "_id": {
@@ -27996,7 +27996,7 @@
         "mopName": "Жуков Лев"
       },
       "airSeconds": 494,
-      "calls": 7,
+      "calls": 6,
       "successfulTargetCalls": 0,
       "targetCalls": 1
     },
@@ -28802,5 +28802,5 @@
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T22:54:27+00:00"
+  "updatedAt": "2026-12-28T02:39:51+00:00"
 }

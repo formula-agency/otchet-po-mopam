@@ -133559,6 +133559,24 @@
           "utmSource": "avito"
         },
         {
+          "dateCreate": "2026-12-15",
+          "daysWithoutAttempt": 3,
+          "daysWithoutCall": 12,
+          "dealId": "7903",
+          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7903/",
+          "lastCallAttemptDate": "2026-12-25",
+          "lastSuccessfulCommunicationDate": "2026-12-16",
+          "meetingHeld": true,
+          "mopId": "",
+          "mopName": "Гавриленко Елена",
+          "offerCallsByDate": {},
+          "offerCallsCount": 0,
+          "stageId": "",
+          "stageName": "0-2 звонка после показа",
+          "title": "Нина Викторовна",
+          "utmSource": "leadit"
+        },
+        {
           "dateCreate": "2026-12-16",
           "daysWithoutAttempt": 3,
           "daysWithoutCall": 12,
@@ -133948,7 +133966,8 @@
       ],
       "newOverdueDealIds": [
         "7685",
-        "7786"
+        "7786",
+        "7903"
       ],
       "previousDate": "2026-12-27"
     }
