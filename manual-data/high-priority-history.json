@@ -131751,7 +131751,11 @@
       "previousDate": "2026-12-26"
     },
     "2026-12-28": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "7062",
+        "7202",
+        "7928"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-12-28",
@@ -132386,11 +132390,11 @@
         },
         {
           "dateCreate": "2026-10-26",
-          "daysWithoutAttempt": 20,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 28,
           "dealId": "7062",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7062/",
-          "lastCallAttemptDate": "2026-12-08",
+          "lastCallAttemptDate": "2026-12-28",
           "lastSuccessfulCommunicationDate": "2026-11-30",
           "meetingHeld": true,
           "mopId": "",
@@ -132880,11 +132884,11 @@
         },
         {
           "dateCreate": "2026-11-06",
-          "daysWithoutAttempt": 20,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 20,
           "dealId": "7202",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7202/",
-          "lastCallAttemptDate": "2026-12-08",
+          "lastCallAttemptDate": "2026-12-28",
           "lastSuccessfulCommunicationDate": "2026-12-08",
           "meetingHeld": true,
           "mopId": "",
@@ -133560,11 +133564,11 @@
         },
         {
           "dateCreate": "2026-12-15",
-          "daysWithoutAttempt": 3,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 12,
           "dealId": "7903",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7903/",
-          "lastCallAttemptDate": "2026-12-25",
+          "lastCallAttemptDate": "2026-12-28",
           "lastSuccessfulCommunicationDate": "2026-12-16",
           "meetingHeld": true,
           "mopId": "",
@@ -133578,11 +133582,11 @@
         },
         {
           "dateCreate": "2026-12-16",
-          "daysWithoutAttempt": 3,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 12,
           "dealId": "7928",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7928/",
-          "lastCallAttemptDate": "2026-12-25",
+          "lastCallAttemptDate": "2026-12-28",
           "lastSuccessfulCommunicationDate": "2026-12-16",
           "meetingHeld": true,
           "mopId": "",
