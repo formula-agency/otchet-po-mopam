@@ -136421,7 +136421,9 @@
       "previousDate": "2026-12-28"
     },
     "2026-12-30": {
-      "calledFromPreviousDealIds": [],
+      "calledFromPreviousDealIds": [
+        "7562"
+      ],
       "calledFromPreviousEvaluated": true,
       "calledFromPreviousSource": "templab-mongodb-attempts",
       "date": "2026-12-30",
@@ -137680,11 +137682,11 @@
         },
         {
           "dateCreate": "2026-11-25",
-          "daysWithoutAttempt": 22,
+          "daysWithoutAttempt": 0,
           "daysWithoutCall": 22,
           "dealId": "7562",
           "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7562/",
-          "lastCallAttemptDate": "2026-12-08",
+          "lastCallAttemptDate": "2026-12-30",
           "lastSuccessfulCommunicationDate": "2026-12-08",
           "meetingHeld": false,
           "mopId": "",
@@ -138437,6 +138439,24 @@
         },
         {
           "dateCreate": "2026-12-15",
+          "daysWithoutAttempt": 1,
+          "daysWithoutCall": 15,
+          "dealId": "7902",
+          "dealUrl": "https://crm.formula-agency.com/crm/deal/details/7902/",
+          "lastCallAttemptDate": "2026-12-29",
+          "lastSuccessfulCommunicationDate": "2026-12-15",
+          "meetingHeld": true,
+          "mopId": "",
+          "mopName": "Аверкиев Дмитрий",
+          "offerCallsByDate": {},
+          "offerCallsCount": 0,
+          "stageId": "",
+          "stageName": "Совершить первый контакт",
+          "title": "Икрам",
+          "utmSource": ""
+        },
+        {
+          "dateCreate": "2026-12-15",
           "daysWithoutAttempt": 15,
           "daysWithoutCall": 15,
           "dealId": "7892",
@@ -139097,6 +139117,7 @@
         "7783",
         "7886",
         "7892",
+        "7902",
         "7905",
         "7910",
         "7911",

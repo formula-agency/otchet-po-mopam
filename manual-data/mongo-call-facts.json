@@ -29046,7 +29046,17 @@
         "mopName": "Абоскалова Анна"
       },
       "airSeconds": 0,
-      "calls": 3,
+      "calls": 5,
+      "successfulTargetCalls": 0,
+      "targetCalls": 0
+    },
+    {
+      "_id": {
+        "day": "2026-12-30",
+        "mopName": "Гавриленко Елена"
+      },
+      "airSeconds": 0,
+      "calls": 0,
       "successfulTargetCalls": 0,
       "targetCalls": 0
     },
@@ -29056,7 +29066,7 @@
         "mopName": "Градцева Елена"
       },
       "airSeconds": 0,
-      "calls": 0,
+      "calls": 1,
       "successfulTargetCalls": 0,
       "targetCalls": 0
     },
@@ -29066,7 +29076,7 @@
         "mopName": "Данчук Марина"
       },
       "airSeconds": 0,
-      "calls": 0,
+      "calls": 1,
       "successfulTargetCalls": 0,
       "targetCalls": 0
     },
@@ -29074,6 +29084,16 @@
       "_id": {
         "day": "2026-12-30",
         "mopName": "Зенкова Анастасия"
+      },
+      "airSeconds": 0,
+      "calls": 5,
+      "successfulTargetCalls": 0,
+      "targetCalls": 0
+    },
+    {
+      "_id": {
+        "day": "2026-12-30",
+        "mopName": "Султанов Есен"
       },
       "airSeconds": 0,
       "calls": 0,
@@ -29086,11 +29106,11 @@
         "mopName": "Фабрициус Татьяна"
       },
       "airSeconds": 0,
-      "calls": 1,
+      "calls": 5,
       "successfulTargetCalls": 0,
       "targetCalls": 0
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T07:35:55+00:00"
+  "updatedAt": "2026-12-30T15:35:06+00:00"
 }
